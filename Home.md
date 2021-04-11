@@ -1,1 +1,1 @@
-# Welcome to the Lux_Game wiki!
+# Welcome to the Lux wiki!
